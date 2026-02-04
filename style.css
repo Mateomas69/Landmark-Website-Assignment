@@ -1,0 +1,43 @@
+/* Base page styles */
+body {
+  background-color: #F1F5F9; /* light gray-blue */
+  color: #0F172A;            /* dark slate */
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Header bar */
+header {
+  background-color: #334155; /* slate */
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+/* Main content layout */
+main {
+  max-width: 980px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+/* Links */
+a {
+  color: #0EA5E9;            /* sky blue */
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+/* Images */
+img {
+  width: 60%;
+  max-width: 640px;
+  display: block;
+  margin: 10px 0;
+  border: 2px solid #475569; /* slate border */
+  border-radius: 10px;
+}
+``  
